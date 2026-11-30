@@ -162,11 +162,15 @@
   ]
  },
  "ai-sdk-skill": {
-  "n": 12,
+  "n": 13,
   "skills": [
    {
     "name": "add-function-examples",
     "desc": "Guide for adding new AI function examples, for testing specific features against the actual provider APIs."
+   },
+   {
+    "name": "add-guideline",
+    "desc": "Use when adding or changing repository guidelines under .agents/guidelines or verifiers under .agents/verifiers."
    },
    {
     "name": "add-harness-package",
@@ -1427,7 +1431,7 @@
   ]
  },
  "aws-agent-toolkit": {
-  "n": 27,
+  "n": 28,
   "skills": [
    {
     "name": "amazon-bedrock",
@@ -1436,6 +1440,10 @@
    {
     "name": "aws-ai-ml",
     "desc": "Selects, deploys, and customizes AI models on Amazon SageMaker. Training or Processing jobs, fine-tuning (SFT/DPO/RLVR/RLAIF), model selection, evaluation, SageMaker or Bedrock deployment, inference optimization and…"
+   },
+   {
+    "name": "aws-app-monetization",
+    "desc": "Sets up pricing and billing for a customer-facing app with paying end users, using AWS App Monetization. Finds what to charge for, recommends plans and prices, creates them after the developer approves, and adds…"
    },
    {
     "name": "aws-auth",
@@ -1851,7 +1859,7 @@
   ]
  },
  "canva-skills": {
-  "n": 14,
+  "n": 16,
   "skills": [
    {
     "name": "canva-agent-guide",
@@ -1882,6 +1890,10 @@
     "desc": "Use the Canva CLI (`canva api`) for Canva REST API workflows with"
    },
    {
+    "name": "canva-create-flyer",
+    "desc": "Create a new single-page flyer in Canva from a brief. Collects the facts the flyer must carry, settles paper size and brand starting point, generates an editable design, checks every date, price and contact detail…"
+   },
+   {
     "name": "canva-design-feedback",
     "desc": "Read a Canva design and return structured, actionable design feedback — visual hierarchy, copy/messaging, layout & spacing, consistency, readability, and accessibility. Read-only; makes no changes to the design. Use…"
    },
@@ -1900,6 +1912,10 @@
    {
     "name": "canva-presentation-time-fitting",
     "desc": "Fit a Canva presentation to a target speaking duration by generating or rewriting presenter notes only (visible slide text is not edited). Use when users say \"make this a 10-minute presentation\", \"split time evenly…"
+   },
+   {
+    "name": "canva-product-ad",
+    "desc": "Create an editable ecommerce product ad in Canva from the user's own product image. Takes product details from a message, a CSV or spreadsheet, a product page URL, or a connected store such as Shopify; uploads the…"
    },
    {
     "name": "canva-resize-for-social-media",
@@ -2901,7 +2917,7 @@
    },
    {
     "name": "clerk-setup",
-    "desc": "Set up Clerk authentication in any project with the Clerk CLI and official framework quickstarts. Use when adding Clerk, initializing Clerk, scaffolding a new app with Clerk, or migrating an existing authentication…"
+    "desc": "Set up Clerk authentication in any project with the Clerk plugin, the Clerk CLI, and official framework quickstarts. Use when adding Clerk, initializing Clerk, scaffolding a new app with Clerk, or migrating an existing…"
    },
    {
     "name": "clerk-swift",
@@ -2984,7 +3000,7 @@
   ]
  },
  "context-engineering-skills": {
-  "n": 20,
+  "n": 21,
   "skills": [
    {
     "name": "advanced-evaluation",
@@ -2993,6 +3009,10 @@
    {
     "name": "bdi-mental-states",
     "desc": "This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-belief transformations, rational agency traces, cognitive agents, BDI ontologies, and neuro-symbolic AI…"
+   },
+   {
+    "name": "compaction-control-profiling",
+    "desc": "This skill should be used when deciding, for a specific model and workload, whether the harness or the model should control compaction, and when qualifying or calibrating that choice with measurements: context-budget…"
    },
    {
     "name": "context-compression",
@@ -3275,7 +3295,7 @@
    },
    {
     "name": "eas-observe",
-    "desc": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInteractiveMarker, the useObserve hook, the Expo Router / React Navigation…"
+    "desc": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for…"
    },
    {
     "name": "eas-simulator",
@@ -3509,7 +3529,7 @@
   ]
  },
  "figma-motion-skill": {
-  "n": 19,
+  "n": 20,
   "skills": [
    {
     "name": "figma-3d-transforms",
@@ -3521,7 +3541,7 @@
    },
    {
     "name": "figma-code-workflows",
-    "desc": "Import or upload local HTML or project files into Figma, choose editable Design frames, runnable Code Layers or standalone Code (also known as Make), and repair imported previews. Use only when the user explicitly names…"
+    "desc": "Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub updates into linked Figma code. It covers editable Design layers, runnable Code Layers, standalone…"
    },
    {
     "name": "figma-create-new-file",
@@ -3569,7 +3589,7 @@
    },
    {
     "name": "figma-use-figjam",
-    "desc": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool."
+    "desc": "Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and adding, replacing, or generating images and vectors. Load it alongside `figma-use` when calling…"
    },
    {
     "name": "figma-use-motion",
@@ -3577,7 +3597,11 @@
    },
    {
     "name": "figma-use-slides",
-    "desc": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool."
+    "desc": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing Design frames, adding and organizing slides, writing speaker notes, generating artwork, and fixing…"
+   },
+   {
+    "name": "figma-weave-workflows",
+    "desc": "Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carries the DAG, handle-typing, node-choice and wiring rules those tools assume. NOT for running a built…"
    },
    {
     "name": "generate-project-plan",
@@ -3656,15 +3680,6 @@
    {
     "name": "xcode-project-setup",
     "desc": "Safely modifies Xcode projects (.pbxproj) to add Swift Packages and link files. Use this skill whenever an iOS project needs dependencies installed (e.g. Firebase, Alamofire)."
-   }
-  ]
- },
- "fixing-motion-performance": {
-  "n": 1,
-  "skills": [
-   {
-    "name": "fixing-motion-performance",
-    "desc": "Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, or reviewing CSS/JS animation…"
    }
   ]
  },
@@ -4070,7 +4085,7 @@
   "skills": [
    {
     "name": "last30days",
-    "desc": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose…"
+    "desc": "Research the last 30 days; doctor diagnoses broken sources."
    }
   ]
  },
@@ -4318,7 +4333,7 @@
   ]
  },
  "matt-pocock-skills": {
-  "n": 39,
+  "n": 40,
   "skills": [
    {
     "name": "ask-matt",
@@ -4326,7 +4341,7 @@
    },
    {
     "name": "chief-of-staff",
-    "desc": "Pursue a long-running goal in a single session by co-ordinating subagents."
+    "desc": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread."
    },
    {
     "name": "claude-handoff",
@@ -4387,6 +4402,10 @@
    {
     "name": "migrate-to-shoehorn",
     "desc": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data."
+   },
+   {
+    "name": "perfect-docs",
+    "desc": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export…"
    },
    {
     "name": "pr",
@@ -4488,11 +4507,39 @@
   ]
  },
  "motion-ai-kit": {
-  "n": 1,
+  "n": 8,
   "skills": [
    {
+    "name": "add-component",
+    "desc": "Add a ready-made animated component or section from Motion's library: carousel, accordion, tabs, marquee, ticker, pricing, hero, testimonials, navigation and more. Use when the user asks to add, insert, make or build…"
+   },
+   {
+    "name": "animate",
+    "desc": "Add, change or fix an animation in JS, React or Vue, with CSS or Motion (motion, motion/react, motion-v, framer-motion): hover and tap effects, enter and exit, scroll, layout and shared-element transitions, drag,…"
+   },
+   {
+    "name": "css-spring",
+    "desc": "Generate a CSS spring or bounce easing as a linear() function. Use when the user asks for a spring, a bounce, a bouncier or springier easing, or a linear() curve in CSS."
+   },
+   {
+    "name": "docs",
+    "desc": "Look up Motion's API, options and working examples, and find example or Motion UI source to build from. Use when the user asks how a Motion feature works, what options it has, or for an example of an effect, and before…"
+   },
+   {
     "name": "motion",
-    "desc": "Animation skill for Motion (prev Framer Motion) and CSS animation. Provides: animation best practices (including specific advice for vanilla JS, React, Vue, Base UI and Radix), documentation and example search, CSS…"
+    "desc": "Motion's entry point for animation work. Use when invoked as /motion, or when the user names Motion, motion/react, motion-v or framer-motion and no more specific Motion skill fits."
+   },
+   {
+    "name": "performance-audit",
+    "desc": "Audit the animation performance of a component, page or URL, grade it with MotionScore (Performance Doctor) and fix what it finds. Use when asked to performance audit, profile or speed up animations, or to find jank,…"
+   },
+   {
+    "name": "transition-preview",
+    "desc": "Show or tune how a transition feels: preview an easing curve or a spring and adjust it with sliders. Use when the user wants to see, visualise, compare or tweak an easing, spring or transition timing."
+   },
+   {
+    "name": "upgrade",
+    "desc": "Upgrade Motion or migrate to it: framer-motion to motion, one Motion version to the next, or GSAP to Motion. Use when the user asks to upgrade, migrate or move between animation library versions."
    }
   ]
  },
@@ -4939,7 +4986,7 @@
    },
    {
     "name": "germany-vat-return",
-    "desc": "German VAT for tax year 2026, centred on the monthly or quarterly advance return (Umsatzsteuer-Voranmeldung, form USt 1 A) under standard taxation. Covers the 19% and 7% rates, including the 7% rate on restaurant and…"
+    "desc": "Prepare a German 2026 advance VAT return under standard taxation: filing rhythm, extension and special prepayment, ordinary domestic supplies and foreign B2B services, input VAT, 2026 form boxes and conditional worked…"
    },
    {
     "name": "leaving-germany-exit-tax",
@@ -5321,7 +5368,7 @@
   ]
  },
  "remotion-skills": {
-  "n": 13,
+  "n": 14,
   "skills": [
    {
     "name": "remotion-best-practices",
@@ -5338,6 +5385,10 @@
    {
     "name": "remotion-docs",
     "desc": "Search Remotion documentation"
+   },
+   {
+    "name": "remotion-elements",
+    "desc": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx…"
    },
    {
     "name": "remotion-interactivity",
