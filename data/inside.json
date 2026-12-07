@@ -109,7 +109,7 @@
   ]
  },
  "agent-browser": {
-  "n": 12,
+  "n": 13,
   "skills": [
    {
     "name": "agent-browser",
@@ -138,6 +138,10 @@
    {
     "name": "modern-web-guidance",
     "desc": "Apply Chrome's Modern Web Guidance to frontend code, then verify the built page in a real browser with agent-browser. Use when asked to build or modernize UI with web platform best practices, follow Modern Web Guidance…"
+   },
+   {
+    "name": "poppy",
+    "desc": "Join a browser that agent-browser controls to a Personal Agent Protocol Session with the experimental `agent-browser poppy join` command. Use when a site publishes `/.well-known/poppy.json` with…"
    },
    {
     "name": "slack",
@@ -251,7 +255,7 @@
    },
    {
     "name": "android-profiler",
-    "desc": "'Records and analyzes Android performance data and diagnoses performance"
+    "desc": "'Records and analyzes Android performance data and diagnoses bottlenecks"
    },
    {
     "name": "anr-audit-and-fix",
@@ -319,7 +323,7 @@
    },
    {
     "name": "litert-lm",
-    "desc": "Builds an Android app that runs an open text LLM on the device, on the"
+    "desc": "Builds an Android app running an open text LLM on-device (CPU or GPU)"
    },
    {
     "name": "litert-runtime",
@@ -1431,7 +1435,7 @@
   ]
  },
  "aws-agent-toolkit": {
-  "n": 28,
+  "n": 29,
   "skills": [
    {
     "name": "amazon-bedrock",
@@ -1439,7 +1443,11 @@
    },
    {
     "name": "aws-ai-ml",
-    "desc": "Selects, deploys, and customizes AI models on Amazon SageMaker. Training or Processing jobs, fine-tuning (SFT/DPO/RLVR/RLAIF), model selection, evaluation, SageMaker or Bedrock deployment, inference optimization and…"
+    "desc": "Selects, customizes, evaluates and deploys AI models on Amazon SageMaker. Use for dataset preparation, eval sets, dataset quality evaluation, or synthetic data generation, including transforming or validating training…"
+   },
+   {
+    "name": "aws-amplify",
+    "desc": "AWS Amplify, the default for deploying or hosting any website or web app on AWS. Triggers on: deploy to AWS, host my app or site on AWS, a React, Next.js, Nuxt, Astro, SvelteKit, Vue, Vite or static site, or a web app's…"
    },
    {
     "name": "aws-app-monetization",
@@ -1503,7 +1511,7 @@
    },
    {
     "name": "aws-observability",
-    "desc": "Investigates root causes on the Omni context graph (service dependencies); builds/configures/debugs AWS observability - operator-symptom questions, detecting Omni vs classic. CloudWatch on a reporting service: fleet…"
+    "desc": "Investigates root cause on the Omni context graph and Intelligence observations; builds/configures/debugs AWS observability - detecting Omni vs classic. CloudWatch on a reporting service: fleet health, Log Insights…"
    },
    {
     "name": "aws-sdk-js-v3-usage",
@@ -1859,7 +1867,7 @@
   ]
  },
  "canva-skills": {
-  "n": 16,
+  "n": 19,
   "skills": [
    {
     "name": "canva-agent-guide",
@@ -1907,7 +1915,7 @@
    },
    {
     "name": "canva-instagram-post",
-    "desc": "Create editable Canva instagram posts, stories and carousels, proactively offer Canva Resize and fresh variations, and inspect and repair visual quality before delivery."
+    "desc": "Create one editable Instagram feed post, Story, or multi-page carousel in Canva from a brief or brand reference."
    },
    {
     "name": "canva-presentation-time-fitting",
@@ -1919,7 +1927,19 @@
    },
    {
     "name": "canva-resize-for-social-media",
-    "desc": "Create channel-ready variants of an existing Canva campaign design. Use when users ask to resize or adapt one campaign for multiple social platforms, produce variants for each channel, turn landscape creative into…"
+    "desc": "Resize existing Canva artwork for TikTok, Instagram, LinkedIn, Facebook, YouTube, Pinterest, X or custom dimensions. Use when users ask for size variants by channel, platform-ready resized copies, or vertical, square…"
+   },
+   {
+    "name": "canva-social-media-campaign",
+    "desc": "Create a coordinated, editable social campaign in Canva from a brief, website, product image, document or existing design. Use for a campaign or a set of assets whose copy, crop and layout need adapting across formats…"
+   },
+   {
+    "name": "canva-template-autofill-setup",
+    "desc": "Turn a Canva design into a reusable, fillable template. Use when someone wants to reuse, repurpose, scale or bulk-generate from a template, fill a design from emails, CRM, sheets or other data, or prep a design for…"
+   },
+   {
+    "name": "canva-thumbnail-maker",
+    "desc": "Create editable Canva YouTube thumbnails from a user's video or stills. When browser tools are available, research top thumbnails from the last 30 days in the video's category and use their design patterns to build a…"
    },
    {
     "name": "canva-translate-design",
@@ -1945,7 +1965,7 @@
    },
    {
     "name": "capacitor-angular",
-    "desc": "Guides the agent through Angular-specific patterns for Capacitor app development. Covers project structure, adding Capacitor to Angular projects, using Capacitor plugins in Angular services and components, NgZone…"
+    "desc": "Guides the agent through Angular-specific patterns for Capacitor app development. Covers project structure, adding Capacitor to Angular projects, using Capacitor plugins in Angular services and components, change…"
    },
    {
     "name": "capacitor-app-creation",
@@ -1961,15 +1981,15 @@
    },
    {
     "name": "capacitor-app-upgrades",
-    "desc": "Guides the agent through upgrading a Capacitor app project to a newer major version. Supports upgrades from Capacitor 4 through 8, including multi-version jumps. Performs all upgrade steps manually — does not use the…"
+    "desc": "Guides the agent through upgrading a Capacitor app project to a newer major version. Supports upgrades from Capacitor 4 through 8, including multi-version jumps. Also covers the Capacitor 8.5 update that moves an iOS…"
    },
    {
     "name": "capacitor-expert",
-    "desc": "A comprehensive starting point for AI agents to work with Capacitor. Covers core concepts, CLI, app creation, plugins, framework integration, best practices, storage, security, testing, troubleshooting, upgrading, and…"
+    "desc": "A comprehensive starting point for AI agents to work with Capacitor. Covers core concepts, version requirements for Capacitor 6 to 8, CLI, app creation, plugins and Premium SDKs, framework integration, best practices,…"
    },
    {
     "name": "capacitor-in-app-purchases",
-    "desc": "Guides the agent through setting up in-app purchases in Capacitor apps. Covers App Store Connect and Google Play Console product configuration, plugin selection (Capawesome Purchases vs. RevenueCat), plugin installation…"
+    "desc": "Guides the agent through setting up in-app purchases in Capacitor apps. Covers App Store Connect and Google Play Console product configuration, plugin selection (Capawesome Purchases, a Premium SDK of Capawesome Cloud,…"
    },
    {
     "name": "capacitor-mcp",
@@ -1985,7 +2005,7 @@
    },
    {
     "name": "capacitor-plugin-spm-support",
-    "desc": "Guides the agent through adding Swift Package Manager (SPM) support to an existing Capacitor plugin. Covers creating a Package.swift manifest, replacing Objective-C bridge files with the CAPBridgedPlugin Swift protocol,…"
+    "desc": "Guides the agent through adding Swift Package Manager (SPM) support to an existing Capacitor plugin. Covers creating a Package.swift manifest for Capacitor 6 through 8, replacing Objective-C bridge files with the…"
    },
    {
     "name": "capacitor-plugin-upgrades",
@@ -1993,11 +2013,11 @@
    },
    {
     "name": "capacitor-plugins",
-    "desc": "Guides the agent through installing, configuring, and using Capacitor plugins from six sources — official Capacitor plugins, Capawesome plugins, Capacitor Community plugins, Capacitor Firebase plugins, Capacitor MLKit…"
+    "desc": "Guides the agent through installing, configuring, and using Capacitor plugins from six sources: official Capacitor plugins, Capawesome plugins, Capacitor Community plugins, Capacitor Firebase plugins, Capacitor MLKit…"
    },
    {
     "name": "capacitor-push-notifications",
-    "desc": "Guides the agent through setting up and using push notifications in Capacitor apps using Firebase Cloud Messaging via the @capacitor-firebase/messaging plugin. Covers Firebase project setup, plugin installation,…"
+    "desc": "Guides the agent through setting up and using push notifications in Capacitor apps using Firebase Cloud Messaging via the @capacitor-firebase/messaging plugin. Covers Firebase project setup, plugin installation for…"
    },
    {
     "name": "capacitor-react",
@@ -2009,15 +2029,15 @@
    },
    {
     "name": "capawesome-cli",
-    "desc": "Guides the agent through installing, authenticating, configuring, and using the Capawesome CLI (@capawesome/cli). Covers installation, interactive and token-based authentication, project linking via…"
+    "desc": "Guides the agent through running, authenticating, and using the Capawesome CLI (@capawesome/cli) for Capawesome Cloud. Covers running the CLI with npx, browser and token login, the form of every command that needs no…"
    },
    {
     "name": "capawesome-cloud",
-    "desc": "Guides the agent through setting up and using Capawesome Cloud for Capacitor and Cordova apps. Covers three core workflows: (1) Native Builds — cloud builds for iOS and Android (Capacitor, Cordova, or native projects),…"
+    "desc": "Guides the agent through setting up and using Capawesome Cloud for Capacitor and Cordova apps with the Capawesome CLI. Covers four workflows: (1) Live Updates: OTA updates via the @capawesome/capacitor-live-update…"
    },
    {
     "name": "capawesome-mcp",
-    "desc": "Guides the agent through connecting an MCP client to the hosted Capawesome MCP server, which exposes always-current Capawesome documentation search and the Capawesome Cloud management API. Covers setup for Claude Code,…"
+    "desc": "Guides the agent through connecting an MCP client to the hosted Capawesome MCP server, which exposes always-current Capawesome documentation search and the Capawesome Cloud management API (apps, builds, deployments,…"
    },
    {
     "name": "capgo-cloud-migration",
@@ -2025,11 +2045,11 @@
    },
    {
     "name": "ionic-angular",
-    "desc": "Guides the agent through Angular-specific patterns for Ionic app development. Covers project structure, standalone vs NgModule architecture detection, Angular Router integration with Ionic navigation (tabs, side menu,…"
+    "desc": "Guides the agent through Angular-specific patterns for Ionic app development. Covers project structure, standalone vs NgModule architecture detection, the Ionic 9 import paths (@ionic/angular and @ionic/angular/lazy)…"
    },
    {
     "name": "ionic-app-creation",
-    "desc": "Guides the agent through creating a new Ionic app using the Ionic CLI. Covers project scaffolding with ionic start, framework selection (Angular, React, Vue), template selection (blank, tabs, sidemenu), Capacitor…"
+    "desc": "Guides the agent through creating a new Ionic app using the Ionic CLI. Covers project scaffolding with ionic start in a form that asks no terminal questions, framework selection (Angular, React, Vue), template selection…"
    },
    {
     "name": "ionic-app-development",
@@ -2037,19 +2057,19 @@
    },
    {
     "name": "ionic-app-upgrades",
-    "desc": "Guides the agent through upgrading an Ionic Framework app to a newer major version. Supports upgrades from Ionic 4 through 8, including multi-version jumps. Covers framework-specific migration steps for Angular, React,…"
+    "desc": "Guides the agent through upgrading an Ionic Framework app to a newer major version. Supports upgrades from Ionic 4 through 9, including multi-version jumps. Covers the automated Ionic migration tool for Ionic 9,…"
    },
    {
     "name": "ionic-appflow-migration",
-    "desc": "Guides the agent through migrating an existing Ionic Appflow project to Capawesome Cloud. Imports an Ionic Appflow organization export with the Capawesome CLI apps:import command — apps, signing certificates,…"
+    "desc": "Guides the agent through migrating an existing Ionic Appflow project to Capawesome Cloud. Imports an Appflow organization export with the Capawesome CLI apps:import command (apps, signing certificates, environments,…"
    },
    {
     "name": "ionic-enterprise-sdk-migration",
-    "desc": "Guides the agent through migrating Capacitor apps from discontinued Ionic Enterprise SDK plugins (Auth Connect, Identity Vault, Secure Storage) to their Capawesome alternatives (OAuth, Vault, Biometrics, Secure…"
+    "desc": "Guides the agent through migrating Capacitor apps from the discontinued Ionic Enterprise SDK plugins (Auth Connect, Identity Vault, Secure Storage) to their Capawesome alternatives, the Premium SDKs OAuth, Vault,…"
    },
    {
     "name": "ionic-expert",
-    "desc": "A comprehensive starting point for AI agents to work with the Ionic Framework. Covers core concepts, components, CLI, theming, layout, lifecycle, navigation, and framework-specific patterns for Angular, React, and Vue.…"
+    "desc": "A comprehensive starting point for AI agents to work with the Ionic Framework. Covers core concepts, version requirements and the differences between Ionic 8 and Ionic 9, components, CLI, theming, layout, lifecycle,…"
    },
    {
     "name": "ionic-framework-mcp",
@@ -2057,11 +2077,11 @@
    },
    {
     "name": "ionic-react",
-    "desc": "Guides the agent through Ionic Framework development with React — project structure, React-specific Ionic components, IonReactRouter and navigation patterns, Ionic lifecycle hooks (useIonViewWillEnter,…"
+    "desc": "Guides the agent through Ionic Framework development with React — project structure, React-specific Ionic components, IonReactRouter and navigation patterns with React Router 6 (Ionic 9) and React Router 5 (Ionic 8 and…"
    },
    {
     "name": "ionic-vue",
-    "desc": "Guides the agent through Ionic Vue development patterns — project structure, Vue-specific Ionic components (IonPage, IonRouterOutlet, IonTabs), navigation with Vue Router and useIonRouter, Ionic lifecycle hooks…"
+    "desc": "Guides the agent through Ionic Vue development patterns for Ionic 9 (Vue 3.5, Vue Router 5) and Ionic 8 — project structure, Vue-specific Ionic components (IonPage, IonRouterOutlet, IonTabs), navigation with Vue Router…"
    },
    {
     "name": "skill-creator",
@@ -2083,139 +2103,139 @@
   "skills": [
    {
     "name": "ads",
-    "desc": "Operate professional paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Use for account intake, source-grounded audits, strategy, budget and…"
+    "desc": "Source-grounded paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X: audits, strategy, budget, math, attribution, tracking, creative, landing…"
    },
    {
     "name": "ads-amazon",
-    "desc": "Audit Amazon Ads profiles, regions, Sponsored Products, Sponsored Brands, Sponsored Display, DSP, portfolios, targeting, search terms, retail readiness, creative, budgets, ACOS, TACOS, reporting, and policy. Use for…"
+    "desc": "Audit Amazon Ads Sponsored Products, Sponsored Brands, Sponsored Display, DSP, ACOS, TACOS, ASIN targeting, retail readiness, and search terms. Read-only."
    },
    {
     "name": "ads-apple",
-    "desc": "Audit Apple Ads measurement, AdServices and AdAttributionKit, campaign and keyword structure, Search Match, App Store placements, custom product pages, bidding, budgets, MMP reconciliation, and policy. Use for Apple…"
+    "desc": "Audit Apple Ads Search Match, App Store placements, custom product pages, AdServices and AdAttributionKit attribution, keywords, and MMP reconciliation. Read-only."
    },
    {
     "name": "ads-attribution",
-    "desc": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices and AdAttributionKit, MMPs, browser and server events, offline conversions, and platform reconciliation. Use for attribution…"
+    "desc": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices, MMPs, and discrepancies. Refuses incompatible conversion totals."
    },
    {
     "name": "ads-audit",
-    "desc": "Run a source-grounded paid-advertising audit for one or more of Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Use for full ad checks, account health reviews,…"
+    "desc": "Run a complete multi-platform paid advertising account audit with deterministic diagnostics, platform workers, partial-audit weighting, and unscored beta checks. Read-only."
    },
    {
     "name": "ads-budget",
-    "desc": "Plan and review paid-media budgets, bidding, pacing, marginal return, targets, constraints, and allocation across supported platforms. Use for ad budget allocation, media budget, bidding strategy, scaling, spend pacing,…"
+    "desc": "Plan and review paid-media budget allocation, bidding strategy, pacing, marginal return, and ROAS targets across platforms. Use ads-math for calculations."
    },
    {
     "name": "ads-competitor",
-    "desc": "Research competitor paid-ad presence, messaging, creative, formats, landing pages, keyword and auction signals, transparent ad libraries, and strategic gaps across supported platforms. Use for competitor ads, ad…"
+    "desc": "Research competitor paid ads, messaging, formats, landing pages, Google Ads Transparency, and Meta Ad Library from transparent public sources. Read-only."
    },
    {
     "name": "ads-create",
-    "desc": "Create source-grounded paid-ad campaign concepts, messaging, copy, creative briefs, and production plans from a validated brand profile, campaign objective, platform requirements, and optional audit evidence. Triggers…"
+    "desc": "Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image files or video. Triggers on: campaign brief, campaign concepts, ad copy, ad messaging, campaign from brand-profile.json."
    },
    {
     "name": "ads-creative",
-    "desc": "Audit paid-ad copy, images, video, hooks, concepts, format coverage, platform-native fit, message match, creative fatigue, accessibility, and policy across supported platforms. Use for creative audit, ad creative,…"
+    "desc": "Audit paid-ad copy, images, video hooks, creative diversity, format coverage, message match, and creative fatigue across platforms. Read-only review."
    },
    {
     "name": "ads-dna",
-    "desc": "Extract a public-safe brand and offer profile for paid advertising from an authorized website and operator input. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual…"
+    "desc": "Extract a public-safe brand and offer profile from an authorized website. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual identity, style guide."
    },
    {
     "name": "ads-generate",
-    "desc": "Generate paid-ad image assets from a validated creative brief and brand profile using an explicitly configured image provider. Triggers on: generate ads, generate ad images, create ad creatives, create ad images, make…"
+    "desc": "Render paid-ad image files from an approved creative brief via a configured provider; writes no copy or concepts. Triggers on: generate ad images, create ad creatives, make ad images, generate visuals, campaign visuals."
    },
    {
     "name": "ads-google",
-    "desc": "Audit Google Ads measurement, Search, Shopping, Performance Max, Demand Gen, YouTube-linked inventory, keywords and search terms, negative-keyword generation or review, creative assets, bidding, budgets, settings, and…"
+    "desc": "Audit Google Ads Search, Shopping, Performance Max, PMax, Demand Gen, GAQL export, search terms, negative keywords, and conversion tracking. Read-only."
    },
    {
     "name": "ads-landing",
-    "desc": "Audit paid-ad landing pages for message match, mobile experience, performance, accessibility, trust, forms, consent, tracking, security, and conversion friction. Use for landing-page audit, post-click experience, LP…"
+    "desc": "Audit paid-ad landing pages for message match, mobile UX, forms, tracking, and conversion friction via guarded fetch. Blocks redirects to private or metadata IPs."
    },
    {
     "name": "ads-launch",
-    "desc": "Draft or explicitly apply a paid-ad campaign launch through Claude Ads capability-gated adapters. Use for campaign creation, launch plans, publishing ads, activating campaigns, uploading creative, or requests to push a…"
+    "desc": "Draft a campaign launch and prepare an approved apply plan through capability-gated adapters with rollback and guardrails. Defaults to --draft."
    },
    {
     "name": "ads-linkedin",
-    "desc": "Audit LinkedIn Ads measurement, Insight Tag and conversions, professional audiences, lead generation, ABM, creative, bidding, budgets, pacing, automation, and policy. Use for LinkedIn Ads, Campaign Manager, Insight Tag,…"
+    "desc": "Audit LinkedIn Ads Insight Tag, Lead Gen Forms, ABM campaigns, Thought Leader Ads, professional audiences, bidding, and B2B policy. Read-only."
    },
    {
     "name": "ads-math",
-    "desc": "Calculate and model paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, impression-share opportunity, budgets, forecasts, and experiment economics. Use for PPC math, ad…"
+    "desc": "Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, and budget forecast models via claude-ads-core."
    },
    {
     "name": "ads-meta",
-    "desc": "Audit Meta Ads measurement, Pixel and Events Manager, attribution, Facebook and Instagram creative, audiences, placements, automation, budgets, account structure, and policy. Use for Meta Ads, Facebook Ads, Instagram…"
+    "desc": "Audit Meta Ads (Facebook and Instagram), Pixel, Events Manager, Advantage+, creative diversity, audiences, placements, and cold-start accounts. Read-only."
    },
    {
     "name": "ads-microsoft",
-    "desc": "Audit Microsoft Advertising measurement, UET, search and audience campaigns, Google imports, syndication, keywords, creative, bidding, budgets, Copilot inventory, and policy. Use for Microsoft Ads, Bing Ads, UET,…"
+    "desc": "Audit Microsoft Advertising (Bing Ads) UET, search and audience campaigns, Google Ads imports, syndication, Copilot inventory, and immutable settings. Read-only."
    },
    {
     "name": "ads-monitor",
-    "desc": "Monitor paid-ad account pacing, delivery, performance, creative fatigue, tracking, policy, and data quality across supported platforms. Use for daily or weekly checks, anomaly review, budget pacing, post-launch…"
+    "desc": "Monitor weekly pacing, delivery, post-launch performance, creative fatigue, tracking health, policy status, and anomalies across paid-ad snapshots. Read-only."
    },
    {
     "name": "ads-optimize",
-    "desc": "Diagnose and draft or explicitly apply paid-ad optimizations using evidence, financial constraints, experiments, and capability-gated adapters. Use for campaign optimization, budget reallocation, bid changes, pausing or…"
+    "desc": "Optimize campaign bids and budget with a reversible draft change, counter-hypothesis, and rollback. Campaign optimization defaults to --draft; refuses deletion."
    },
    {
     "name": "ads-photoshoot",
-    "desc": "Generate rights-cleared paid-ad product photography variants from an authorized source image and validated brand profile. Triggers on: product photo, product photography, virtual photoshoot, photoshoot, enhance product…"
+    "desc": "Generate rights-cleared product photography variants from an authorized product image. Triggers on: product photo, product photography, photoshoot, enhance product image, studio shot, lifestyle shot."
    },
    {
     "name": "ads-pinterest",
-    "desc": "Audit Pinterest Ads measurement, Pinterest Tag and Conversions API, catalog and shopping readiness, visual creative, audiences, Performance+ intent, budgets, brand safety, and reporting. Use for Pinterest Ads, promoted…"
+    "desc": "Audit Pinterest Ads promoted Pins, catalog sales, shopping ads, Pinterest Tag, Performance+, and visual creative. Read-only platform audit."
    },
    {
     "name": "ads-plan",
-    "desc": "Create a professional paid-advertising strategy covering objectives, economics, platform selection, campaign architecture, audiences, budget, creative, measurement, experiments, governance, rollout, and reporting. Use…"
+    "desc": "Build paid-advertising strategy, media plan, channel architecture, budget cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test design, power, and readout."
    },
    {
     "name": "ads-reddit",
-    "desc": "Audit Reddit Ads measurement, campaign structure, community and interest targeting, creative-native fit, catalog advertising, budgets, brand safety, and reporting. Use for Reddit Ads, conversation ads, community…"
+    "desc": "Audit Reddit Ads community targeting, conversation ads, Reddit Pixel, dynamic product ads, catalog readiness, and brand safety. Read-only."
    },
    {
     "name": "ads-report",
-    "desc": "Render Markdown, HTML, or PDF paid-advertising reports from a validated Claude Ads JSON run bundle. Use for ads report, client report, audit PDF, executive audience reporting, or exporting prior audit and plan results."
+    "desc": "Render a client Markdown, HTML, or PDF report from a validated Claude Ads JSON audit bundle with calibrated Observed, Diagnosed, Assumed, and Unverified labels."
    },
    {
     "name": "ads-research",
-    "desc": "Refresh Claude Ads platform, API, policy, regulation, benchmark, issue, pull-request, fork, and repository evidence. Use for ads research refresh, expired refresh_due dates, stale API or platform claims,…"
+    "desc": "Refresh stale paid-ads API, policy, benchmark, and GitHub research sources, handling expired refresh_due dates and reverify-or-demote checks cleanly."
    },
    {
     "name": "ads-server-side-tracking",
-    "desc": "Audit server-side paid-media measurement including server-side tag management, platform conversion APIs, event taxonomy, browser/server deduplication, consent, hashing, data quality, observability, and privacy. Use for…"
+    "desc": "Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server deduplication, event_id, consent, and hashing. Read-only."
    },
    {
     "name": "ads-setup",
-    "desc": "Set up a paid-media client, account, data-source, privacy, and mutation-guardrail profile for Claude Ads. Use for onboarding, initial configuration, API tokens or credential profiles, environment-variable or keychain…"
+    "desc": "Onboard a new paid-media client and set up KPI, data-source, privacy, credential-reference, and account guardrails. Handles safe installation and refuses secret storage."
    },
    {
     "name": "ads-snapchat",
-    "desc": "Audit Snapchat Ads measurement, Snap Pixel and Conversions API, mobile and app campaigns, creative, AR and catalog formats, audiences, budgets, brand safety, and reporting. Use for Snapchat Ads, Snap Ads, Snap Pixel,…"
+    "desc": "Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog formats, mobile creative, and brand safety. Read-only."
    },
    {
     "name": "ads-test",
-    "desc": "Design and evaluate paid-ad experiments with hypotheses, randomization units, sample-size and duration assumptions, guardrails, platform experiment tools, analysis, and decision rules. Use for A/B test, split test,…"
+    "desc": "Design one paid-ad A/B test or experiment and read it out: preregistered hypothesis, power, sample size, duration, randomization, and stopping rules without peeking."
    },
    {
     "name": "ads-tiktok",
-    "desc": "Audit TikTok Ads measurement, Pixel, mobile-first creative, audiences, Smart+, Shop and commerce campaigns, bidding, budgets, pacing, attribution, and policy. Use for TikTok Ads, TikTok Pixel, Smart+, TikTok Shop Ads,…"
+    "desc": "Audit TikTok Ads Pixel, Smart+, TikTok Shop, GMV Max, Spark Ads, mobile creative, and attribution. Read-only; use ads-server-side-tracking for server events."
    },
    {
     "name": "ads-validate",
-    "desc": "Validate Claude Ads contracts, scoring inputs, run bundles, capabilities, source freshness, safety, installation, uninstall, or release readiness. Use for ads validate, ads status, ads next, maturity checks,…"
+    "desc": "Validate the Claude Ads run bundle, schemas, maturity, capabilities, ownership-manifest uninstall, and release readiness via ads validate, ads status, and ads next."
    },
    {
     "name": "ads-x",
-    "desc": "Audit X Ads measurement, X Pixel and Conversions API, campaign objectives, keyword and conversation targeting, creative, budgets, brand safety, app measurement, and reporting. Use for X Ads, Twitter Ads, promoted posts,…"
+    "desc": "Audit X Ads (Twitter Ads) promoted posts, conversation targeting, X Pixel, keyword targeting, brand safety, and reporting. Read-only."
    },
    {
     "name": "ads-youtube",
-    "desc": "Audit YouTube Ads campaign setup, video inventory, Shorts, in-stream, CTV, creative, audiences, brand safety, bidding, and measurement. Use for YouTube Ads, video ads, pre-roll, bumper ads, skippable in-stream, Shorts…"
+    "desc": "Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV campaigns, video creative, brand safety, and measurement. Read-only; use ads-google for Search."
    }
   ]
  },
@@ -3208,7 +3228,7 @@
   ]
  },
  "elevenlabs-skills": {
-  "n": 13,
+  "n": 14,
   "skills": [
    {
     "name": "agents",
@@ -3217,6 +3237,10 @@
    {
     "name": "dubbing",
     "desc": "Dub audio and video into other languages using the ElevenLabs Dubbing API (dubbing_v2), preserving the original speakers' voices. Use when translating videos, podcasts, or recordings into other languages, localizing…"
+   },
+   {
+    "name": "migration",
+    "desc": "Move a project's OpenAI speech code to ElevenLabs, in any language. Use when the user wants to migrate, switch, port or replace OpenAI text to speech (`audio.speech`, `/v1/audio/speech`, `tts-1`, `tts-1-hd`,…"
    },
    {
     "name": "music",
@@ -3541,7 +3565,7 @@
    },
    {
     "name": "figma-code-workflows",
-    "desc": "Use this skill to bring an existing local project, HTML file, or GitHub repo into Figma as code, or to pull GitHub updates into linked Figma code. It covers editable Design layers, runnable Code Layers, standalone…"
+    "desc": "Import existing local projects, HTML files, or GitHub repos into Figma as editable Design layers, runnable Code Layers, or standalone Code/Make files; pull GitHub updates into linked Figma code; fix imported previews.…"
    },
    {
     "name": "figma-create-new-file",
@@ -3623,7 +3647,7 @@
   ]
  },
  "firebase-agent-skills": {
-  "n": 14,
+  "n": 15,
   "skills": [
    {
     "name": "extension-to-functions-codebase",
@@ -3672,6 +3696,10 @@
    {
     "name": "firebase-security-rules-auditor",
     "desc": "Audits Firebase (Firestore, Cloud Storage) security rules for vulnerabilities, privilege escalation, role bypasses, create vs update inconsistencies, resource exhaustion, type safety, size limits, and hasOnly ownership…"
+   },
+   {
+    "name": "firebase-ssr",
+    "desc": "Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments with per-request isolation, server-to-client serialization, and client state resumption. Use when building SSR routes, loaders, actions, or…"
    },
    {
     "name": "firestore-rules-creation",
@@ -4553,7 +4581,7 @@
   ]
  },
  "neon-agent-skills": {
-  "n": 8,
+  "n": 9,
   "skills": [
    {
     "name": "neon",
@@ -4582,6 +4610,10 @@
    {
     "name": "neon-realtime",
     "desc": "Neon Realtime makes any SQL query live. Build realtime, reactive apps and agents on Lakebase Postgres with live SQL queries and reactivity primitives. Use when app UI or agent state must update live from database rows…"
+   },
+   {
+    "name": "postgres-best-practices",
+    "desc": "Best practices and guidelines for working with Postgres. Covers schema design, indexing strategies, query optimization, migrations, and common pitfalls. Use when writing SQL, designing database schemas, optimizing…"
    },
    {
     "name": "score-eval",
@@ -4835,7 +4867,7 @@
   ]
  },
  "next-js-agent-skills": {
-  "n": 6,
+  "n": 7,
   "skills": [
    {
     "name": "next-bundle-optimizer",
@@ -4860,11 +4892,15 @@
    {
     "name": "next-partial-prefetching-optimizer",
     "desc": "Optimize what selected Next.js client navigations include before the click under Partial Prefetching. Use after Cache Components and Partial Prefetching are adopted when the user wants selected URL-specific UI to be…"
+   },
+   {
+    "name": "next-performance",
+    "desc": "Slow Next.js app: load as the first step, before measuring anything yourself. Use when a route or request is slow or intermittent (including monorepo apps the user names without saying Next.js), browser startup or…"
    }
   ]
  },
  "notion-plugin": {
-  "n": 12,
+  "n": 13,
   "skills": [
    {
     "name": "notion-build-my-engineering-wiki",
@@ -4883,8 +4919,8 @@
     "desc": "Captures conversations and supplied notes as Notion wiki pages, how-to guides, FAQs, decision records, or retrospectives. Use when saving or updating durable knowledge from existing context; use research-documentation…"
    },
    {
-    "name": "notion-meeting-intelligence",
-    "desc": "Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and relevant research. Use for meeting preparation, recurring meeting context, or updating meeting outcomes; use knowledge-capture…"
+    "name": "notion-meeting-prep",
+    "desc": "Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and relevant research. Use for preparing the next or upcoming meeting, meeting preparation, recurring meeting context, or updating…"
    },
    {
     "name": "notion-organize-my-semester",
@@ -4893,6 +4929,10 @@
    {
     "name": "notion-plan-marketing-campaigns",
     "desc": "Organize campaign briefs, content ideas, and production work in Notion. Use when planning a marketing campaign, building a content calendar, or tracking content production."
+   },
+   {
+    "name": "notion-planner",
+    "desc": "Guides people from a multi-step goal to a working Notion plan, recommending a setup and building useful tasks, drafts and views. Keeps the same plan current as priorities and dates change. Use proactively for planning…"
    },
    {
     "name": "notion-research-documentation",
@@ -5396,7 +5436,7 @@
    },
    {
     "name": "remotion-license",
-    "desc": "Find Remotion license information, FAQs, terms, and where to buy a license."
+    "desc": "Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations."
    },
    {
     "name": "remotion-maps",
@@ -5454,15 +5494,91 @@
   ]
  },
  "revenuecat-ai-toolkit": {
-  "n": 47,
+  "n": 49,
   "skills": [
    {
-    "name": "create-revenuecat-project",
-    "desc": "Set up a complete RevenueCat project from scratch — creates apps, products, entitlements, offerings, and packages in the correct order. Use when the user wants to create a new RevenueCat project, configure in-app…"
+    "name": "ad-tracking",
+    "desc": "Add RevenueCat ad monetization tracking to an app so ad impressions, clicks, revenue and rewarded ads appear in RevenueCat Charts next to subscription revenue. Use when the user asks to track ad revenue in RevenueCat,…"
+   },
+   {
+    "name": "app-valuation",
+    "desc": "Use this skill when the user asks how much their app is worth, what they could sell their app for, how app valuations or acquisitions work, or how to prepare a subscription app for sale/exit."
+   },
+   {
+    "name": "audiences",
+    "desc": "How to query audiences and build links to the RevenueCat dashboard Audiences (customer lists) with filters applied. Use to answer questions about \"which customers\", and when identifying, filtering, or ranking the user's…"
+   },
+   {
+    "name": "cli",
+    "desc": "Drive RevenueCat from the terminal with the `rc` CLI, an alternative to the RevenueCat MCP server for humans, CI, and agents. Covers install, authentication, command discovery, and output conventions. Use for uploading…"
+   },
+   {
+    "name": "customer-center",
+    "desc": "Add the RevenueCat Customer Center (self service subscription management UI) to an app. Use when the user asks to add a customer center, build a self service subscriptions screen, let users manage subscriptions in app,…"
+   },
+   {
+    "name": "dashboard-links",
+    "desc": "How to link to pages in the RevenueCat dashboard (offerings, products, customers, settings, integrations, paywalls, experiments, etc.). For chart links with filters, use the querying-charts skill; for filtered customer…"
+   },
+   {
+    "name": "entitlements-gate",
+    "desc": "Check whether a RevenueCat user currently has access to a paid feature via entitlements. Use when the user asks to gate a feature behind premium, check if the user has a pro subscription, read customerInfo active…"
+   },
+   {
+    "name": "experiment-analysis",
+    "desc": "Use when the user asks to analyze or understand a RevenueCat experiment or its results."
+   },
+   {
+    "name": "experiments",
+    "desc": "Use when the user asks to create, prepare, or set up a RevenueCat experiment (A/B test), to prepare its variant offerings or paywalls, or to start, pause, resume, or stop an experiment via the RevenueCat MCP experiment…"
+   },
+   {
+    "name": "forecasting",
+    "desc": "Use this skill whenever the user asks for a forecast, projection, extrapolation, or run-rate (MRR, ARR, revenue, or subscribers N months out; revenue to the end of the month or year), or asks what ad spend or…"
+   },
+   {
+    "name": "identify-user",
+    "desc": "Tie RevenueCat identity to your app's auth system. Use when the user asks to log in to RevenueCat, sync a user with RevenueCat, switch RevenueCat user on login, log out of RevenueCat, move a user from anonymous to…"
    },
    {
     "name": "integrate-revenuecat",
     "desc": "End-to-end RevenueCat integration — sets up the dashboard side via the RevenueCat MCP or the `rc` CLI (project, app, public API key) and installs/configures the Purchases SDK in the app. Use when the user asks to add…"
+   },
+   {
+    "name": "migrate",
+    "desc": "Migrate to RevenueCat from raw StoreKit or Google Play Billing, or upgrade the RevenueCat SDK across a major version. Use when the user says migrate to RevenueCat, switch from StoreKit to RC, upgrade RevenueCat SDK,…"
+   },
+   {
+    "name": "migrate-placements-to-checkpoints",
+    "desc": "Convert RevenueCat Placements (Targeting by Placement, getCurrentOfferingForPlacement, presentPaywall / presentPaywallIfNeeded tied to a placement, legacy offering targeting) in the user's app code to Checkpoints…"
+   },
+   {
+    "name": "migrate-to-spm",
+    "desc": "Move the RevenueCat SDK's iOS dependency from CocoaPods or Carthage to Swift Package Manager. Use when the user says migrate from CocoaPods to SPM, move off CocoaPods, CocoaPods trunk read-only, migrate from Carthage to…"
+   },
+   {
+    "name": "paywall",
+    "desc": "Display a RevenueCat paywall inside an app using the RevenueCatUI SDK. Use when the user asks to add a paywall, show a RevenueCat paywall, present PaywallView, integrate RevenueCatUI, gate a premium screen with a…"
+   },
+   {
+    "name": "paywall-design",
+    "desc": "Must invoke for any request to create, edit, evaluate, understand, or improve a RevenueCat Paywall in the dashboard — including questions about a specific paywall or general paywall design recommendations, when the…"
+   },
+   {
+    "name": "product-store-state",
+    "desc": "How to read and change a product's state in the stores (App Store Connect, Google Play, RC Billing, Test Store) — prices, availability, localizations, trials and offers, or creating a product in a store. Use before…"
+   },
+   {
+    "name": "project-setup",
+    "desc": "Use when the user wants to create or set up a RevenueCat project, or is getting ready to sell: creating apps, products, entitlements, offerings and packages in the right order, asking whether they need an entitlement or…"
+   },
+   {
+    "name": "purchase-flow",
+    "desc": "Implement the RevenueCat purchase and restore flow. Use when the user asks to buy a package, purchase a subscription, fetch offerings, build the purchase logic behind a custom (hand-coded) paywall, handle purchase…"
+   },
+   {
+    "name": "querying-charts",
+    "desc": "Use when the user asks about RevenueCat data, analytics, charts, or KPIs — querying charts with get-chart-options-schema and get-chart-data (including how many purchases, subscriptions, trials, or conversions happened),…"
    },
    {
     "name": "rc-alternative-billing",
@@ -5549,99 +5665,31 @@
     "desc": "Used for all interaction with RevenueCat not covered by a different skill"
    },
    {
-    "name": "revenuecat-ad-tracking",
-    "desc": "Add RevenueCat ad monetization tracking to an app so ad impressions, clicks, revenue and rewarded ads appear in RevenueCat Charts next to subscription revenue. Use when the user asks to track ad revenue in RevenueCat,…"
-   },
-   {
-    "name": "revenuecat-app-valuation",
-    "desc": "Use this skill when the user asks how much their app is worth, what they could sell their app for, how app valuations or acquisitions work, or how to prepare a subscription app for sale/exit."
-   },
-   {
-    "name": "revenuecat-audiences",
-    "desc": "Use before sharing a link to a filtered customer list or audience, and when identifying, filtering, or ranking the user's customers (a segment, who they are, a product or duration, spend, renewals, status, country,…"
-   },
-   {
     "name": "revenuecat-billing",
     "desc": "Use when the user asks about their RevenueCat plan, billing, their RevenueCat invoices, or how much they will have to pay RevenueCat."
    },
    {
-    "name": "revenuecat-charts",
-    "desc": "Use when the user asks about RevenueCat data, analytics, charts, or KPIs — querying charts with get-chart-options-schema and get-chart-data, interpreting subscription metrics, or sharing dashboard chart links. For…"
+    "name": "sdk-compatibility",
+    "desc": "Use to check whether an SDK version supports a RevenueCat feature, whether the user needs to upgrade SDKs, why an SDK-gated feature is not working, what a recent SDK update changed, how much of a project's recent…"
    },
    {
-    "name": "revenuecat-cli",
-    "desc": "Drive RevenueCat from the terminal with the `rc` CLI, an alternative to the RevenueCat MCP server for humans, CI, and agents. Covers install, authentication, command discovery, and output conventions. Use for uploading…"
-   },
-   {
-    "name": "revenuecat-customer-center",
-    "desc": "Add the RevenueCat Customer Center (self service subscription management UI) to an app. Use when the user asks to add a customer center, build a self service subscriptions screen, let users manage subscriptions in app,…"
-   },
-   {
-    "name": "revenuecat-dashboard-links",
-    "desc": "How to link to pages in the RevenueCat dashboard (offerings, products, customers, settings, integrations, paywalls, experiments, etc.). For chart links with filters, use revenuecat-charts; for filtered customer lists,…"
-   },
-   {
-    "name": "revenuecat-entitlements-gate",
-    "desc": "Check whether a RevenueCat user currently has access to a paid feature via entitlements. Use when the user asks to gate a feature behind premium, check if the user has a pro subscription, read customerInfo active…"
-   },
-   {
-    "name": "revenuecat-experiment-analysis",
-    "desc": "Use when the user asks to analyze or understand a RevenueCat experiment or its results."
-   },
-   {
-    "name": "revenuecat-experiments",
-    "desc": "Use when the user asks to create, prepare, or set up a RevenueCat experiment (A/B test), to prepare its variant offerings or paywalls, or to start, pause, resume, or stop an experiment via the RevenueCat MCP experiment…"
-   },
-   {
-    "name": "revenuecat-forecasting",
-    "desc": "Use this skill whenever the user asks for a forecast, projection, extrapolation, or run-rate (MRR, ARR, revenue, or subscribers N months out; revenue to the end of the month or year), or asks what ad spend or…"
-   },
-   {
-    "name": "revenuecat-identify-user",
-    "desc": "Tie RevenueCat identity to your app's auth system. Use when the user asks to log in to RevenueCat, sync a user with RevenueCat, switch RevenueCat user on login, log out of RevenueCat, move a user from anonymous to…"
-   },
-   {
-    "name": "revenuecat-migrate",
-    "desc": "Migrate to RevenueCat from raw StoreKit or Google Play Billing, or upgrade the RevenueCat SDK across a major version. Use when the user says migrate to RevenueCat, switch from StoreKit to RC, upgrade RevenueCat SDK,…"
-   },
-   {
-    "name": "revenuecat-migrate-to-spm",
-    "desc": "Move the RevenueCat SDK's iOS dependency from CocoaPods or Carthage to Swift Package Manager. Use when the user says migrate from CocoaPods to SPM, move off CocoaPods, CocoaPods trunk read-only, migrate from Carthage to…"
-   },
-   {
-    "name": "revenuecat-paywall",
-    "desc": "Display a RevenueCat paywall inside an app using the RevenueCatUI SDK. Use when the user asks to add a paywall, show a RevenueCat paywall, present PaywallView, integrate RevenueCatUI, gate a premium screen with a…"
-   },
-   {
-    "name": "revenuecat-paywall-design",
-    "desc": "Must invoke for any request to create, edit, evaluate, understand, or improve a RevenueCat Paywall in the dashboard — including questions about a specific paywall or general paywall design recommendations, and uploading…"
-   },
-   {
-    "name": "revenuecat-purchase-flow",
-    "desc": "Implement the RevenueCat purchase and restore flow. Use when the user asks to buy a package, purchase a subscription, fetch offerings, build the purchase logic behind a custom (hand-coded) paywall, handle purchase…"
-   },
-   {
-    "name": "revenuecat-sdk-compatibility",
-    "desc": "Check whether an SDK version supports a RevenueCat feature, whether an SDK upgrade is required, why an SDK-gated feature is not working, or how much of a project's recent subscriber base is on incompatible SDK versions.…"
-   },
-   {
-    "name": "revenuecat-status",
+    "name": "status",
     "desc": "Get a quick overview of your RevenueCat project configuration including apps, products, entitlements, offerings, and webhooks."
    },
    {
-    "name": "revenuecat-store-state",
-    "desc": "Use when the user wants to inspect or change the state of products in App Store Connect, Google Play Console, RC Billing, or Test Store (prices, availability, localizations, review screenshots) via RevenueCat…"
+    "name": "targeting-rules",
+    "desc": "Use when the user asks about targeting rules or checkpoint rules: what they are and how the two types differ, which rule serves a customer or audience, or which rules use a flow or checkpoint. Also use when listing,…"
    },
    {
-    "name": "revenuecat-testing-setup",
+    "name": "testing-purchases",
     "desc": "Set up a testing environment for RevenueCat purchases without charging real money. Use when the user says test RevenueCat purchases, sandbox setup, StoreKit configuration file, license tester, how do I test purchases…"
    },
    {
-    "name": "revenuecat-troubleshoot",
+    "name": "troubleshooting",
     "desc": "Diagnose and resolve RevenueCat integration issues — inspects dashboard configuration through the RevenueCat MCP, walks the SDK debug logs, and covers code-side gotchas. Use when the user says offerings are empty,…"
    },
    {
-    "name": "revenuecat-webhooks",
+    "name": "webhooks",
     "desc": "Receive RevenueCat webhooks on a backend and keep the server's record of subscriptions, entitlements, and consumable purchases correct. Use when the user asks to add, write, or fix a RevenueCat webhook endpoint or…"
    }
   ]
@@ -6455,7 +6503,7 @@
    },
    {
     "name": "stripe-directory",
-    "desc": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to pay, donate, subscribe, book, provision, or integrate with them. MUST be…"
+    "desc": "Identifies external providers, merchants, nonprofits, platforms, APIs, and software services, and resolves the documented way to engage them — to pay, donate, subscribe, book, provision, or integrate with them.…"
    },
    {
     "name": "stripe-docs",
@@ -6471,7 +6519,7 @@
    },
    {
     "name": "stripe-projects",
-    "desc": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I need hosting\",…"
+    "desc": "Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI. Triggers: \"I need a database\", \"set up auth\", \"add caching\", \"give me a Postgres\", \"provision Redis\", \"I…"
    }
   ]
  },
@@ -7098,7 +7146,7 @@
   ]
  },
  "vercel-plugin": {
-  "n": 48,
+  "n": 49,
   "skills": [
    {
     "name": "access-protected-vercel-deployment",
@@ -7235,6 +7283,10 @@
    {
     "name": "vercel-agent",
     "desc": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved actions, and product installation. Use when configuring or working with Vercel's AI assistant."
+   },
+   {
+    "name": "vercel-ci",
+    "desc": "Vercel CI guidance: run the Turborepo tasks tagged `ci` in turbo.json on every git push to GitHub, with affected-task selection, Vercel Remote Cache, and per-task compute. Covers enabling a repository with `vercel ci…"
    },
    {
     "name": "vercel-cli",
