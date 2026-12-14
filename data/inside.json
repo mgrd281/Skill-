@@ -190,7 +190,7 @@
    },
    {
     "name": "ai-sdk",
-    "desc": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2) Want to build AI agents,…"
+    "desc": "Default TypeScript library for AI and LLM features. Prefer the AI SDK (`ai`) over raw provider REST clients (`openai`, `@anthropic-ai/sdk`, `@google/genai`) or manual `fetch` calls when building text generation,…"
    },
    {
     "name": "capture-api-response-test-fixture",
@@ -223,7 +223,7 @@
   ]
  },
  "android-skills": {
-  "n": 42,
+  "n": 44,
   "skills": [
    {
     "name": "adaptive",
@@ -338,8 +338,16 @@
     "desc": "Provides a structured workflow for migrating an Android XML View to Jetpack"
    },
    {
+    "name": "ml-kit-genai-decision",
+    "desc": "Implements fast (under 50ms incremental per batched question), calibrated"
+   },
+   {
+    "name": "ml-kit-genai-embedding",
+    "desc": "Implements on-device text and multimodal vector embeddings and AppSearch"
+   },
+   {
     "name": "ml-kit-genai-prompt-api",
-    "desc": "Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use"
+    "desc": "Analyzes Android codebases to implement the ML Kit GenAI Prompt API."
    },
    {
     "name": "mlkit-agent-api",
@@ -1197,7 +1205,7 @@
   "skills": [
    {
     "name": "app-store-screenshots",
-    "desc": "Use when building App Store or Google Play screenshot pages, generating exportable marketing screenshots for iOS, macOS, and/or Android apps, or scaffolding a screenshot editor with Next.js. Triggers on app store, mac…"
+    "desc": "Use when building App Store or Google Play screenshot pages, generating exportable marketing screenshots for iOS, visionOS, macOS, or Android apps, or scaffolding a screenshot editor with Next.js. Triggers on app store,…"
    }
   ]
  },
@@ -1977,15 +1985,15 @@
    },
    {
     "name": "capacitor-app-spm-migration",
-    "desc": "Guides the agent through migrating an existing Capacitor app project from CocoaPods to Swift Package Manager (SPM) for iOS dependency management. Covers prerequisite checks, inventorying installed Capacitor plugins,…"
+    "desc": "Guides the agent through migrating an existing Capacitor app project from CocoaPods to Swift Package Manager (SPM) for iOS dependency management. Converts the iOS project in place: keeps the `ios/` folder and the app's…"
    },
    {
     "name": "capacitor-app-upgrades",
-    "desc": "Guides the agent through upgrading a Capacitor app project to a newer major version. Supports upgrades from Capacitor 4 through 8, including multi-version jumps. Also covers the Capacitor 8.5 update that moves an iOS…"
+    "desc": "Guides the agent through upgrading a Capacitor app project to a newer major version. Supports upgrades from Capacitor 4 through 9, including multi-version jumps. Covers Capacitor itself and the official plugins with…"
    },
    {
     "name": "capacitor-expert",
-    "desc": "A comprehensive starting point for AI agents to work with Capacitor. Covers core concepts, version requirements for Capacitor 6 to 8, CLI, app creation, plugins and Premium SDKs, framework integration, best practices,…"
+    "desc": "A comprehensive starting point for AI agents to work with Capacitor. Covers core concepts, version requirements for Capacitor 6 to 9, CLI, app creation, plugins and Premium SDKs, framework integration, best practices,…"
    },
    {
     "name": "capacitor-in-app-purchases",
@@ -2005,11 +2013,11 @@
    },
    {
     "name": "capacitor-plugin-spm-support",
-    "desc": "Guides the agent through adding Swift Package Manager (SPM) support to an existing Capacitor plugin. Covers creating a Package.swift manifest for Capacitor 6 through 8, replacing Objective-C bridge files with the…"
+    "desc": "Guides the agent through adding Swift Package Manager (SPM) support to an existing Capacitor plugin. Covers creating a Package.swift manifest for Capacitor 6 through 9, replacing Objective-C bridge files with the…"
    },
    {
     "name": "capacitor-plugin-upgrades",
-    "desc": "Guides the agent through upgrading a Capacitor plugin to a newer major version. Supports upgrades from Capacitor 4 through 8, including multi-version jumps. Covers automated upgrade via official migration tools, Android…"
+    "desc": "Guides the agent through upgrading a Capacitor plugin to a newer major version. Supports upgrades from Capacitor 4 through 9, including multi-version jumps. Covers automated upgrade via official migration tools, Android…"
    },
    {
     "name": "capacitor-plugins",
@@ -2386,7 +2394,7 @@
   ]
  },
  "claude-code-workflows": {
-  "n": 185,
+  "n": 186,
   "skills": [
    {
     "name": "accessibility-compliance",
@@ -2720,7 +2728,7 @@
   ]
  },
  "claude-seo": {
-  "n": 35,
+  "n": 36,
   "skills": [
    {
     "name": "seo",
@@ -2835,6 +2843,10 @@
     "desc": "Programmatic SEO planning and analysis for pages generated at scale from data sources. Covers template engines, URL patterns, internal linking automation, thin content safeguards, and index bloat prevention. Use when…"
    },
    {
+    "name": "seo-publish",
+    "desc": "Last step for a blog article that already exists as a Markdown or MDX file: run this plugin's pre-publish SEO and MDX checks, place the file in the user's Git-backed site (Next.js, Astro, Hugo, Jekyll, Docusaurus) using…"
+   },
+   {
     "name": "seo-schema",
     "desc": "Detect, validate, or generate Schema.org JSON-LD for a supplied page or entity. Use only when structured data or rich-result markup is requested."
    },
@@ -2865,7 +2877,7 @@
   ]
  },
  "clerk-skills": {
-  "n": 23,
+  "n": 24,
   "skills": [
    {
     "name": "audit-clerk-skill",
@@ -2910,6 +2922,10 @@
    {
     "name": "clerk-expo",
     "desc": "Add Clerk authentication to Expo and React Native apps using @clerk/expo. Use for Expo setup, prebuilt native components (AuthView, UserButton), custom sign-in/sign-up flows (email, password, SMS/phone OTP, MFA),…"
+   },
+   {
+    "name": "clerk-mcp-server",
+    "desc": "Write the server code that protects and instruments an MCP server with Clerk using @clerk/mcp-tools in Express, Hono, or Next.js. Use for MCP server authentication, OAuth protected resource metadata, MCP analytics or…"
    },
    {
     "name": "clerk-migrate",
@@ -3323,7 +3339,7 @@
    },
    {
     "name": "eas-simulator",
-    "desc": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever…"
+    "desc": "Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator). Read before using eas simulator commands. Use to run a build, drive an app, take screenshots, share a…"
    },
    {
     "name": "eas-update",
@@ -3560,6 +3576,10 @@
     "desc": "Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotation cannot express. Use whenever a request reaches into the third dimension — \"make it 3D\", \"add…"
    },
    {
+    "name": "figma-add-prototyping",
+    "desc": "Load alongside figma-use whenever creating, editing, or removing native Figma prototype interactions, including wiring click-through flows, navigation, and component states. Inspect broad flows with…"
+   },
+   {
     "name": "figma-code-connect",
     "desc": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update…"
    },
@@ -3622,10 +3642,6 @@
    {
     "name": "figma-use-slides",
     "desc": "Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing Design frames, adding and organizing slides, writing speaker notes, generating artwork, and fixing…"
-   },
-   {
-    "name": "figma-weave-workflows",
-    "desc": "Use BEFORE building, editing or wiring up a Figma Weave workflow graph or AI pipeline with the weave_* MCP tools. Carries the DAG, handle-typing, node-choice and wiring rules those tools assume. NOT for running a built…"
    },
    {
     "name": "generate-project-plan",
@@ -4051,7 +4067,7 @@
    },
    {
     "name": "heygen-avatar",
-    "desc": "Create a persistent HeyGen avatar — a reusable face + voice identity for the agent, the user, or any named character — powered by HeyGen Avatar V technology. Prompt-based creation by default (description → HeyGen builds…"
+    "desc": "Create a persistent HeyGen avatar — a reusable face + voice identity for the agent, the user, or any named character — rendered with HeyGen Avatar 6, the newest avatar engine. Prompt-based creation by default…"
    },
    {
     "name": "heygen-translate",
@@ -4069,6 +4085,51 @@
    {
     "name": "humanizer",
     "desc": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes…"
+   }
+  ]
+ },
+ "iart-motion-skills": {
+  "n": 10,
+  "skills": [
+   {
+    "name": "animated-infographic",
+    "desc": "This skill should be used when the user asks to \"make an animated infographic\", \"create an infographic video\", \"build an infographic animation\", \"animate an explainer infographic\", \"do a sequenced reveal of icons and…"
+   },
+   {
+    "name": "animation-principles",
+    "desc": "This skill should be used when the user asks to \"make this animation feel natural\", \"fix motion that feels stiff/floaty/cheap\", \"my animation looks robotic\", \"choose an easing curve\", \"how do I use the Graph Editor\",…"
+   },
+   {
+    "name": "chart-animation",
+    "desc": "This skill should be used when the user asks to \"make a bar chart race\", \"turn a CSV into a video\", \"make a motion graphic from these numbers/percentages/statistics\" (any short video whose subject is a set of figures),…"
+   },
+   {
+    "name": "explainer-video",
+    "desc": "This skill should be used when the user asks to \"make an explainer video\", \"a 30-second explainer\" (any request for an N-second explainer is a video, even without the word), \"turn this into a short explainer\", \"write a…"
+   },
+   {
+    "name": "javascript-animation",
+    "desc": "This skill should be used when the user asks to \"draw every frame in JavaScript\", \"make an animation with no image assets\", \"animate this in code / on a canvas\", \"make a hand-drawn style animated video\", \"turn this into…"
+   },
+   {
+    "name": "lower-thirds",
+    "desc": "Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, drawn frame by frame in JavaScript on a canvas and rendered…"
+   },
+   {
+    "name": "motion-art-direction",
+    "desc": "This skill should be used when the user asks to \"direct a motion graphics video\", \"do creative/art direction for a video\", \"define a motion language\", \"set the tone and pacing\", \"make the animation feel consistent\",…"
+   },
+   {
+    "name": "remotion-video",
+    "desc": "This skill should be used when the user asks to \"make a video with Remotion\", \"create a programmatic/data-driven video in React\", \"render an MP4/GIF from code\", \"animate with useCurrentFrame/interpolate/spring\", \"sync…"
+   },
+   {
+    "name": "repo-launch-video",
+    "desc": "Make a short launch or release video for a software project from its own repository. Reads the README, package manifest, changelog and examples, collects only facts the repo states, then shows the real thing (its actual…"
+   },
+   {
+    "name": "talking-head-b-roll",
+    "desc": "Add b-roll motion graphics to a talking-head video. Transcribes the recording with word timings, decides line by line when the speaker is shown, when a graphic is laid over them and when a full-frame graphic covers…"
    }
   ]
  },
@@ -4361,7 +4422,7 @@
   ]
  },
  "matt-pocock-skills": {
-  "n": 40,
+  "n": 39,
   "skills": [
    {
     "name": "ask-matt",
@@ -4458,10 +4519,6 @@
    {
     "name": "setup-matt-pocock-skills",
     "desc": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills."
-   },
-   {
-    "name": "setup-pre-commit",
-    "desc": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time…"
    },
    {
     "name": "setup-ts-deep-modules",
@@ -4605,7 +4662,7 @@
    },
    {
     "name": "neon-postgres",
-    "desc": "Guides and best practices for working with Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (including schema-only, reset-from-parent, and branch-per-PR workflows), autoscaling,…"
+    "desc": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress…"
    },
    {
     "name": "neon-realtime",
@@ -5018,7 +5075,7 @@
    },
    {
     "name": "germany-to-switzerland-cross-border-tax",
-    "desc": "Use this skill for a German resident who works in Switzerland, or a German who moves there, tax year 2026. Covers the frontier commuter (Grenzgänger) rule in art. 15a of the Germany-Switzerland treaty: Swiss withholding…"
+    "desc": "Use this Guide for a German resident who works in Switzerland, or a German who moves there, tax year 2026. Covers the frontier commuter (Grenzgänger) rule in art. 15a of the Germany-Switzerland treaty: Swiss withholding…"
    },
    {
     "name": "germany-transfer-pricing",
@@ -5436,7 +5493,7 @@
    },
    {
     "name": "remotion-license",
-    "desc": "Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations."
+    "desc": "Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations."
    },
    {
     "name": "remotion-maps",
@@ -6111,7 +6168,7 @@
   "skills": [
    {
     "name": "shopify",
-    "desc": "Build anything on Shopify. One skill covering every Shopify developer surface: Flow workflows, Use Shopify CLI, Admin API, ShopifyQL, Storefront GraphQL API, Partner API, Customer Account API, Payments Apps API, Shopify…"
+    "desc": "Build on Shopify: Flow workflows, Use Shopify CLI, Admin API, ShopifyQL, Storefront GraphQL API, Partner API, Customer Account API, Payments Apps API, Shopify Functions, Polaris App Home, Polaris Admin Extensions,…"
    },
    {
     "name": "shopify-admin",
@@ -6792,7 +6849,7 @@
   ]
  },
  "trail-of-bits-skills": {
-  "n": 97,
+  "n": 98,
   "skills": [
    {
     "name": "address-sanitizer",
@@ -6983,6 +7040,10 @@
     "desc": "Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files). Use when generating a ProVerif model, formally verifying a protocol, converting a Mermaid…"
    },
    {
+    "name": "migrate-orjson-to-meteorjson",
+    "desc": "Migrates direct Python uses of orjson to meteorjson and identifies packages that still require orjson. Use when implementing or reviewing that migration."
+   },
+   {
     "name": "modern-cpp",
     "desc": "Guides C++ code toward modern idioms (C++20/23/26). Use when writing new C++ code, modernizing legacy patterns, or working on security-critical C++. Replaces raw pointers with smart pointers, SFINAE with concepts,…"
    },
@@ -7029,10 +7090,6 @@
    {
     "name": "regression-hunt",
     "desc": "Use when investigating regressions in PRs or commits, coordinating a regression campaign, or resuming saved progress."
-   },
-   {
-    "name": "replay-regression",
-    "desc": "Use when independently verifying a supplied PoC against fresh live before/after deployments."
    }
   ]
  },
